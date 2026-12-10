@@ -1,0 +1,28 @@
+<!-- Template HTML menu Harga Barang & Barang yang Sedang Dibutuhkan untuk masyarakat. -->
+<div class="harga-page">
+  <section class="needed-spotlight">
+    <div class="section-heading compact">
+      <div>
+        <p class="eyebrow">PRIORITAS BANK SAMPAH</p>
+        <h2>Barang Sedang Dibutuhkan</h2>
+      </div>
+      <span class="badge badge-orange">{{NEEDED_COUNT}} jenis</span>
+    </div>
+    <div class="needed-grid">{{NEEDED_CARDS}}</div>
+  </section>
+
+  <section class="catalog-section">
+    <div class="section-heading compact">
+      <div>
+        <p class="eyebrow">DAFTAR HARGA RESMI</p>
+        <h2>Semua Harga Barang</h2>
+      </div>
+      <span class="muted">{{CATALOG_COUNT}} barang</span>
+    </div>
+    <div class="toolbar mobile-toolbar">
+      <input id="harga-search" class="search" type="search" value="{{SEARCH}}" placeholder="Cari jenis sampah, plastik, kardus, elektronik…">
+      <div class="chip-row" role="tablist" aria-label="Filter kategori">{{CATEGORY_CHIPS}}</div>
+    </div>
+    <div class="m-card-list">{{CATALOG_CARDS}}</div>
+  </section>
+</div>

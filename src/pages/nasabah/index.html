@@ -1,0 +1,14 @@
+<!-- Template HTML fitur data nasabah, saldo tabungan, dan kelayakan akun masyarakat (3x setor). -->
+<div class="section-heading">
+  <div><p class="muted">Daftar warga penabung. Setelah 3x menabung/jual sampah, nasabah dapat mengaktifkan akun Masyarakat.</p></div>
+  <button class="button primary" data-action="add-customer">＋ Tambah nasabah</button>
+</div>
+<div class="toolbar mobile-toolbar">
+  <input id="search" class="search" type="search" value="{{SEARCH}}" placeholder="Cari nama, kode, atau telepon nasabah…">
+  <span class="muted">{{COUNT}} nasabah</span>
+</div>
+<div class="m-card-list mobile-only-cards">{{CARDS}}</div>
+<div class="table-wrap desktop-table"><table>
+  <thead><tr><th>KODE</th><th>NAMA NASABAH</th><th>TELEPON</th><th>ALAMAT</th><th>SETOR / AKUN</th><th class="right">SALDO TABUNGAN</th>{{ACTION_HEADER}}</tr></thead>
+  <tbody>{{ROWS}}</tbody>
+</table></div>

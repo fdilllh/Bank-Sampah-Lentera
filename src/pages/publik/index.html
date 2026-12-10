@@ -1,0 +1,151 @@
+<!-- Halaman publik web mobile Bank Sampah Lentera (dapat dilihat masyarakat tanpa login). -->
+<div class="pub-shell">
+  <header class="pub-topbar">
+    <div class="pub-brand">
+      <span class="brand-mark mobile-brand">♻</span>
+      <div>
+        <b>Bank Sampah Lentera</b>
+        <small>Tabungan Sampah Warga</small>
+      </div>
+    </div>
+    <div class="pub-top-actions">
+      <button type="button" class="button secondary compact-btn" data-open-auth="claim">Daftar 3x</button>
+      <button type="button" class="button primary compact-btn" data-open-auth="login">Masuk</button>
+    </div>
+  </header>
+
+  <main class="pub-content">
+    <section id="pub-home" class="pub-hero">
+      <span class="pub-pill">♻ TERBUKA UNTUK WARGA · TANPA LOGIN</span>
+      <h1>Barang Bekas Anda Punya Nilai Rupiah!</h1>
+      <p>Jangan langsung buang kardus, botol plastik, logam, minyak jelantah, atau elektronik bekas. Setorkan ke <b>Bank Sampah Lentera</b> untuk menjadi tabungan atau uang tunai.</p>
+      <div class="pub-hero-cta">
+        <a href="#pub-jadwal" class="button pub-btn-light">📅 Lihat Jadwal Setor</a>
+        <button type="button" class="button pub-btn-outline" data-open-auth="claim">🔓 Cek & Daftar Akun (3x Setor)</button>
+      </div>
+    </section>
+
+    <section id="pub-jadwal" class="pub-schedule-card">
+      <div class="pub-schedule-head">
+        <div>
+          <span class="eyebrow">JADWAL PELAKSANAAN</span>
+          <h2>Setiap Bulan 1x · Minggu Pertama</h2>
+        </div>
+        <span class="badge badge-orange">Rutin</span>
+      </div>
+      <div class="pub-schedule-main">
+        <div class="pub-schedule-row">
+          <span class="pub-sch-icon">📅</span>
+          <div>
+            <b>Hari Jumat (Minggu Pertama Setiap Bulan)</b>
+            <small>Dilaksanakan rutin sebulan sekali untuk penimbangan & penabungan warga.</small>
+          </div>
+        </div>
+        <div class="pub-schedule-row">
+          <span class="pub-sch-icon">🕘</span>
+          <div>
+            <b>Pukul 09.00 – 11.00 WIB (Siang)</b>
+            <small>Datang membawa barang bekas terpilah yang sudah dibersihkan dan kering.</small>
+          </div>
+        </div>
+      </div>
+      <div class="pub-next-date">
+        <span>Jadwal terdekat:</span>
+        <strong>{{NEXT_SCHEDULE}}</strong>
+      </div>
+    </section>
+
+    <section id="pub-kinerja" class="pub-section">
+      <div class="section-heading compact">
+        <div>
+          <p class="eyebrow">KINERJA BANK SAMPAH LENTERA</p>
+          <h2>Dampak Nyata Bersama Warga</h2>
+        </div>
+      </div>
+      <div class="pub-stats-grid">
+        <article class="pub-stat">
+          <span class="stat-icon green">👥</span>
+          <strong>{{CUSTOMER_COUNT}}</strong>
+          <small>Warga penabung aktif</small>
+        </article>
+        <article class="pub-stat">
+          <span class="stat-icon blue">⚖️</span>
+          <strong>{{TOTAL_WEIGHT}} <small>kg</small></strong>
+          <small>Sampah terkelola</small>
+        </article>
+        <article class="pub-stat">
+          <span class="stat-icon orange">♻️</span>
+          <strong>{{WEIGHING_COUNT}}x</strong>
+          <small>Penimbangan tercatat</small>
+        </article>
+        <article class="pub-stat">
+          <span class="stat-icon purple">🏷️</span>
+          <strong>{{ITEM_COUNT}}</strong>
+          <small>Jenis barang diterima</small>
+        </article>
+      </div>
+      {{NEEDED_SECTION}}
+      <div class="pub-categories-box">
+        <p class="eyebrow" style="margin:0 0 8px;">JENIS BARANG YANG BISA DIJUAL</p>
+        <div class="pub-cat-list">{{CATEGORY_PILLS}}</div>
+      </div>
+    </section>
+
+    <section id="pub-tentang" class="pub-section">
+      <div class="pub-info-card">
+        <span class="eyebrow">APA ITU BANK SAMPAH LENTERA?</span>
+        <h2>Ubah Sampah Terpilah Jadi Tabungan Berkah</h2>
+        <p><b>Bank Sampah Lentera</b> adalah wadah pengelolaan barang bekas dan sampah bernilai ekonomis milik warga. Setiap barang yang Anda bawa ditimbang secara transparan oleh petugas dan langsung dihargai sesuai daftar harga resmi—bisa ditabung maupun dicairkan tunai.</p>
+        <div class="pub-steps">
+          <div class="pub-step"><span>1</span><div><b>Pilah dari Rumah</b><small>Pisahkan kardus, botol plastik bersih, logam, jelantah, dan elektronik bekas.</small></div></div>
+          <div class="pub-step"><span>2</span><div><b>Bawa Saat Jadwal</b><small>Hadir pada Jumat minggu pertama pukul 09.00 – 11.00 siang.</small></div></div>
+          <div class="pub-step"><span>3</span><div><b>Timbang & Jadi Rupiah</b><small>Hasil penimbangan masuk ke saldo tabungan Anda atau dicairkan langsung.</small></div></div>
+          <div class="pub-step"><span>4</span><div><b>Buka Akun Masyarakat (3x Setor)</b><small>Setelah 3x menabung/jual sampah, Anda dapat akun login untuk cek harga, barang dibutuhkan, dan foto kelayakan produk.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pub-manfaat" class="pub-section">
+      <div class="section-heading compact">
+        <div>
+          <p class="eyebrow">MANFAAT BERGABUNG</p>
+          <h2>Kenapa Setor ke Lentera?</h2>
+        </div>
+      </div>
+      <div class="pub-benefits-grid">
+        <article class="pub-benefit">
+          <span>💰</span>
+          <div><b>Nilai Ekonomi Nyata</b><small>Barang bekas rumah tangga berubah jadi tabungan rupiah yang bisa ditarik kapan saja.</small></div>
+        </article>
+        <article class="pub-benefit">
+          <span>🌱</span>
+          <div><b>Lingkungan Lebih Bersih</b><small>Mengurangi sampah plastik, minyak jelantah, dan limbah elektronik mencemari lingkungan.</small></div>
+        </article>
+        <article class="pub-benefit">
+          <span>📱</span>
+          <div><b>Fitur Mobile Setelah 3x Setor</b><small>Cek harga terbaru, barang prioritas dibutuhkan, dan foto barang Anda untuk cek kelayakan jual.</small></div>
+        </article>
+        <article class="pub-benefit">
+          <span>🤝</span>
+          <div><b>Transparan & Terpercaya</b><small>Setiap timbangan tercatat per jenis barang, berat, dan nilai rupiahnya.</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="pub-bottom-cta">
+      <h3>Sudah Menabung 3x di Lentera?</h3>
+      <p>Aktifkan akun Masyarakat Anda dengan Kode Nasabah atau No. HP terdaftar untuk cek harga & foto kelayakan barang.</p>
+      <div class="pub-cta-row">
+        <button type="button" class="button primary full" data-open-auth="claim">Daftar Akun Masyarakat</button>
+        <button type="button" class="button secondary full" data-open-auth="login">Masuk (Masyarakat / Petugas / Admin)</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav pub-bottom-nav" aria-label="Navigasi publik">
+    <a class="bnav-btn is-active" href="#pub-home"><span class="bnav-icon">🏠</span><span class="bnav-label">Beranda</span></a>
+    <a class="bnav-btn" href="#pub-jadwal"><span class="bnav-icon">📅</span><span class="bnav-label">Jadwal</span></a>
+    <a class="bnav-btn" href="#pub-manfaat"><span class="bnav-icon">🌱</span><span class="bnav-label">Manfaat</span></a>
+    <button type="button" class="bnav-btn" data-open-auth="login"><span class="bnav-icon">🔐</span><span class="bnav-label">Masuk</span></button>
+  </nav>
+</div>

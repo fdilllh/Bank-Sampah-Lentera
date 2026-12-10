@@ -1,0 +1,63 @@
+/* Tampilan web mobile untuk menu Harga Barang & Barang Sedang Dibutuhkan. */
+.needed-spotlight {
+  margin-bottom: 22px;
+}
+.needed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+.needed-card {
+  background: linear-gradient(180deg, #fffaf3 0%, #fff 100%);
+  border: 1px solid #f0d7b5;
+  border-radius: 16px;
+  padding: 14px;
+  display: grid;
+  gap: 8px;
+}
+.needed-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.needed-card h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #203128;
+}
+.needed-price {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--green);
+}
+.needed-note {
+  margin: 0;
+  font-size: 11px;
+  color: #7c5c33;
+  line-height: 1.45;
+}
+.chip-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+.chip {
+  flex: none;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: #4f5e55;
+  border-radius: 999px;
+  padding: 8px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  min-height: 36px;
+}
+.chip.is-active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}

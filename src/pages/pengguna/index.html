@@ -1,0 +1,13 @@
+<!-- Template HTML fitur daftar akun aktor (Admin, Petugas, Masyarakat). -->
+<div class="section-heading">
+  <p class="muted">{{DESCRIPTION}}</p>
+  <div class="button-group"><button class="button secondary" data-print>Cetak daftar</button><button class="button primary" data-action="add-user">＋ Tambah akun</button></div>
+</div>
+<div class="toolbar mobile-toolbar">
+  <div class="chip-row" role="tablist" aria-label="Filter peran pengguna">{{ROLE_CHIPS}}</div>
+</div>
+<div class="m-card-list mobile-only-cards">{{CARDS}}</div>
+<div class="table-wrap desktop-table"><table>
+  <thead><tr><th>NAMA</th><th>EMAIL</th><th>PERAN</th><th>TERHUBUNG</th><th>DIBUAT</th></tr></thead>
+  <tbody>{{ROWS}}</tbody>
+</table></div>

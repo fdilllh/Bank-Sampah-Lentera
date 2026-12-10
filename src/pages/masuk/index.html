@@ -1,0 +1,35 @@
+<!-- Template HTML layar masuk dan aktivasi akun masyarakat (3x setor). -->
+<main class="login-wrap">
+  <section class="login-card">
+    <button type="button" class="back-public-btn" id="back-to-public">← Kembali ke Beranda Publik</button>
+    <div class="brand-mark">♻</div>
+    <p class="eyebrow">BANK SAMPAH LENTERA</p>
+    <h1>Selamat datang</h1>
+    <p class="muted">Portal web mobile untuk Admin, Petugas, dan Masyarakat Lentera.</p>
+
+    <div class="auth-tabs" role="tablist" aria-label="Mode akses">
+      <button type="button" class="auth-tab {{LOGIN_TAB_ACTIVE}}" data-auth-tab="login">Masuk Akun</button>
+      <button type="button" class="auth-tab {{CLAIM_TAB_ACTIVE}}" data-auth-tab="claim">Daftar Masyarakat</button>
+    </div>
+
+    <div id="auth-panel-login" {{LOGIN_HIDDEN}}>
+      <form id="login-form">
+        <label>Alamat email<input name="email" type="email" autocomplete="username" required placeholder="nama@email.com"></label>
+        <label>Kata sandi<input name="password" type="password" autocomplete="current-password" required placeholder="Kata sandi"></label>
+        <button class="button primary full">{{BUTTON_TEXT}}</button>
+        {{ERROR}}
+        <p class="hint">Sudah menabung/jual sampah 3x di Lentera? Pilih tab <b>Daftar Masyarakat</b> untuk mengaktifkan akun Anda.</p>
+      </form>
+    </div>
+
+    <div id="auth-panel-claim" {{CLAIM_HIDDEN}}>
+      <form id="check-eligibility-form">
+        <label>Kode Nasabah atau No. HP terdaftar
+          <input name="identifier" value="{{CLAIM_IDENTIFIER}}" required placeholder="Contoh: NSB-0001 atau 08123456789">
+        </label>
+        <button class="button secondary full" type="submit">Cek Syarat 3x Nabung Sampah</button>
+      </form>
+      {{ELIGIBILITY_RESULT}}
+    </div>
+  </section>
+</main>
